@@ -1,5 +1,6 @@
 Last Edit: 19.06.2023
 
+# Data
 ## Given Data 
 Here you will find all the data that already exists through the data sources I used. No changes were made here. 
 
@@ -9,3 +10,5 @@ Link to Dataset where this file comes from: https://dataverse.harvard.edu/datase
 
 ## Splitted Data 
 - [splitted_data.zip](https://github.com/lorenaMasterthesis/Masterthesis/files/11785091/splitted_data.zip)
+
+# Notebooks
