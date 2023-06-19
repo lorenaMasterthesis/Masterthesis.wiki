@@ -1,4 +1,9 @@
+Last Edit: 19.06.2023
+
 ## Given Data 
+Here you will find all the data that already exists through the data sources I used. No changes were made here. 
+
+Link to Dataset where this file comes from: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/DBW86T
 [HAM10000_metadata.csv](https://github.com/lorenaMasterthesis/Masterthesis/files/11785093/HAM10000_metadata.csv)
 
 ## Splitted Data 
