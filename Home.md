@@ -11,6 +11,8 @@ Link to Dataset where this file comes from: https://dataverse.harvard.edu/datase
 ## Splitted Data 
 - [splitted_data.zip](https://github.com/lorenaMasterthesis/Masterthesis/files/11797180/splitted_data.zip)
 
+## Trained Models
+- 
 
 # Notebooks
 [Splitted Dataset of HAM10000](https://github.com/lorenaMasterthesis/Masterthesis/blob/main/Splitting_HAM10000.ipynb)
