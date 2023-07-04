@@ -16,7 +16,11 @@ Link to Dataset where this file comes from: https://dataverse.harvard.edu/datase
 
 ## Feature Calculation 
 - [feature_image_data.csv](https://github.com/lorenaMasterthesis/Masterthesis/files/11934733/feature_image_data.csv)
-
+### Features
+- 
+- 
+- 
+-
 
 # Notebooks
 [Splitted Dataset of HAM10000](https://github.com/lorenaMasterthesis/Masterthesis/blob/main/Splitting_HAM10000.ipynb)
